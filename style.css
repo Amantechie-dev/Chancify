@@ -1,0 +1,65 @@
+/* Main Background & Fonts */
+.stApp {
+    background-color: #0d0f14;
+    color: #f0f2f5;
+}
+
+/* Elegant Brand Logo Element */
+.brand-logo {
+    font-size: 2.2rem;
+    font-weight: 800;
+    background: linear-gradient(45deg, #00f2fe, #4facfe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 1px;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+
+.brand-sub {
+    font-size: 0.85rem;
+    color: #6c7a9c;
+    margin-top: -5px;
+    margin-bottom: 25px;
+}
+
+/* Polished Card Elements */
+.dashboard-card {
+    background-color: #161a23;
+    border: 1px solid #242b3d;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+
+/* Metrics Highlighting */
+.metric-val {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #00f2fe;
+}
+
+/* Dark premium look for text areas and fields */
+.stTextArea textarea, .stTextInput input {
+    background-color: #1a202c !important;
+    color: #ffffff !important;
+    border: 1px solid #2d3748 !important;
+    border-radius: 12px !important;
+}
+
+/* Button Aesthetics */
+.stButton>button {
+    background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%) !important;
+    color: #0d0f14 !important;
+    font-weight: 700 !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 12px 24px !important;
+    transition: all 0.3s ease !important;
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 242, 254, 0.4) !important;
+}
